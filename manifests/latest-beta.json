@@ -1,14 +1,14 @@
 {
-  "version": "v1.8.21-beta.1",
-  "pub_date": "2026-12-09T21:17:36Z",
+  "version": "v1.8.21",
+  "pub_date": "2026-12-10T00:48:15Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRN2dDSkh1U3VYT2svT0grdGp6aFowU3FpZUxxaW5YWTd5Nlh3S0RscjZxQXM4UnNJd3RDbUxka3J4dHZPbmFvdWpmdTNTOFBaUEtTalh5eWZuZ1IrR3FVNmxEMlpEWlFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODUxMDUxCWZpbGU6TWFya1ZpZXdlcl91bml2ZXJzYWwuYXBwLnRhci5negp4aVZhWlRRaURZQmo5M2IrVHJRVlJoRU1Dai8yWXVUWjJCSGtNQS8wU1VtMGZSb1Y1cjVwWWFKMitQTEZmMW1acVBTMmxQazNtcFFLR0d3V2docjZDdz09Cg==",
-      "url": "https://github.com/SeungbinBaik/markviewer-releases/releases/download/v1.8.21-beta.1/MarkViewer_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRN2dDSkh1U3VYT3UrK1YwZGtPUVVGaFlhTXVNb3JLeTk4UjlYaGJrUUJLSlppR0ZxOVhpcE5SNS9XMmRCbjZzclpCdXRQR0V6dTFWK0l5dDJKb09jMFk1aUV5UzJPNWdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODYzNjg5CWZpbGU6TWFya1ZpZXdlcl91bml2ZXJzYWwuYXBwLnRhci5negozSWtscUZrVzlpUUNhTmN1QjRvS2cxOU5kNFdvRE95cHRMb0VYaHBSWGNkSE9rblczUFVSeGQzaTIyaDkxeTBvU3UyZ2RzK2FvU0hLY0tmRUNpcWZDdz09Cg==",
+      "url": "https://github.com/SeungbinBaik/markviewer-releases/releases/download/v1.8.21/MarkViewer_universal.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRN2dDSkh1U3VYT2svT0grdGp6aFowU3FpZUxxaW5YWTd5Nlh3S0RscjZxQXM4UnNJd3RDbUxka3J4dHZPbmFvdWpmdTNTOFBaUEtTalh5eWZuZ1IrR3FVNmxEMlpEWlFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODUxMDUxCWZpbGU6TWFya1ZpZXdlcl91bml2ZXJzYWwuYXBwLnRhci5negp4aVZhWlRRaURZQmo5M2IrVHJRVlJoRU1Dai8yWXVUWjJCSGtNQS8wU1VtMGZSb1Y1cjVwWWFKMitQTEZmMW1acVBTMmxQazNtcFFLR0d3V2docjZDdz09Cg==",
-      "url": "https://github.com/SeungbinBaik/markviewer-releases/releases/download/v1.8.21-beta.1/MarkViewer_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRN2dDSkh1U3VYT3UrK1YwZGtPUVVGaFlhTXVNb3JLeTk4UjlYaGJrUUJLSlppR0ZxOVhpcE5SNS9XMmRCbjZzclpCdXRQR0V6dTFWK0l5dDJKb09jMFk1aUV5UzJPNWdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODYzNjg5CWZpbGU6TWFya1ZpZXdlcl91bml2ZXJzYWwuYXBwLnRhci5negozSWtscUZrVzlpUUNhTmN1QjRvS2cxOU5kNFdvRE95cHRMb0VYaHBSWGNkSE9rblczUFVSeGQzaTIyaDkxeTBvU3UyZ2RzK2FvU0hLY0tmRUNpcWZDdz09Cg==",
+      "url": "https://github.com/SeungbinBaik/markviewer-releases/releases/download/v1.8.21/MarkViewer_universal.app.tar.gz"
     }
   }
 }
